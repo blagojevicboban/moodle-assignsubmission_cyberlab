@@ -1,5 +1,7 @@
 # CyberLab Submission (Moodle Assignment Submission Plugin)
 
+**Website:** [CyberLab on CodeLab Edu](https://codelabedu.com/cybersecurity-labs-moodle) · [playground](https://codelabedu.com/play-cyberlab) · [free question packs](https://codelabedu.com/packs)
+
 **CyberLab** (`assignsubmission_cyberlab`) lets students solve interactive cybersecurity and cryptography lab exercises directly inside a Moodle **Assignment**, and lets teachers inspect submitted states in the Moodle Grader interface.
 
 ## Requirements
